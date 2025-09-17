@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUFIX Community Links</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: #f7f7f7;
+        padding: 20px;
+        margin: 0;
+      }
+
+      .logo {
+        width: 120px;
+        max-width: 30%;
+        margin: 20px auto;
+      }
+
+      h1 {
+        color: #b22222; /* أحمر MUFIX */
+        margin-bottom: 25px;
+        font-size: 1.8rem;
+      }
+
+      .links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .links a {
+        flex: 1 1 calc(45% - 10px);
+        min-width: 120px;
+        padding: 15px;
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 12px;
+        transition: 0.3s;
+        font-size: 1rem;
+      }
+
+      .facebook {
+        background: #1877f2;
+      }
+      .instagram {
+        background: #e4405f;
+      }
+      .linkedin {
+        background: #0a66c2;
+      }
+      .youtube {
+        background: #ff0000;
+      }
+      .website {
+        background: #ff7f00;
+      } /* برتقالي */
+      .whatsapp {
+        background: #25d366;
+      }
+
+      .links a:hover {
+        opacity: 0.9;
+        transform: scale(1.05);
+      }
+
+      /* للموبايل الصغير */
+      @media (max-width: 500px) {
+        h1 {
+          font-size: 1.4rem;
+        }
+        .links {
+          flex-direction: column;
+          gap: 12px;
+        }
+        .links a {
+          flex: 1 1 100%;
+          font-size: 0.95rem;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img src="mufix pic.jpg" alt="MUFIX Logo" class="logo" />
+    <h1>MUFIX Community ✨</h1>
+    <div class="links">
+      <a
+        class="facebook"
+        href="https://facebook.com/mufixcommunity"
+        target="_blank"
+        >فيسبوك</a
+      >
+      <a
+        class="instagram"
+        href="https://instagram.com/mufixcommunity"
+        target="_blank"
+        >إنستجرام</a
+      >
+      <a
+        class="linkedin"
+        href="https://linkedin.com/company/mufixcommunity"
+        target="_blank"
+        >لينكدإن</a
+      >
+      <a
+        class="youtube"
+        href="https://youtube.com/@mufixcommunity"
+        target="_blank"
+        >يوتيوب</a
+      >
+      <a class="website" href="https://mufix.org" target="_blank">الموقع</a>
+      <a class="whatsapp" href="https://wa.me/201234567890" target="_blank"
+        >واتساب</a
+      >
+    </div>
+  </body>
+</html>
